@@ -1,0 +1,49 @@
+<svg width="1200" height="380" viewBox="0 0 1200 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+    </style>
+  </defs>
+  
+    <g transform="translate(0, 0)">
+      <rect width="586" height="178" rx="18" fill="#111a2e" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="24" width="4" height="44" rx="2" fill="#22d3ee"/>
+
+      <text x="28" y="34" fill="#22d3ee" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">01  ·  EDTECH · AI · REAL-TIME</text>
+      <text x="28" y="64" fill="#f8fafc" font-size="24" font-weight="800" letter-spacing="-0.4" class="sans">Saboqchi</text>
+      <text x="28" y="90" fill="#94a3b8" font-size="13.5" class="sans">O'zbek tilidagi ta'lim platformasi — Excalidraw jonli doska,</text>
+      <text x="28" y="110" fill="#94a3b8" font-size="13.5" class="sans">Gemini AI ustoz va ilmiy himoya kengashi laboratoriyalari.</text>
+      <rect x="28" y="128" width="100" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="78.0" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">TypeScript</text><rect x="138.0" y="128" width="100" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="188.0" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">JavaScript</text><rect x="248.0" y="128" width="70" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="283.0" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">Python</text><rect x="328.0" y="128" width="92" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="374.2" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">Gemini AI</text>
+    </g>
+    <g transform="translate(614, 0)">
+      <rect width="586" height="178" rx="18" fill="#111a2e" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="24" width="4" height="44" rx="2" fill="#10b981"/>
+
+      <text x="28" y="34" fill="#10b981" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">02  ·  DESKTOP · WINDOWS 11</text>
+      <text x="28" y="64" fill="#f8fafc" font-size="24" font-weight="800" letter-spacing="-0.4" class="sans">QuickVocab</text>
+      <text x="28" y="90" fill="#94a3b8" font-size="13.5" class="sans">Alt+T global popup tarjimon, SQLite LRU kesh (&lt;65 MB RAM),</text>
+      <text x="28" y="110" fill="#94a3b8" font-size="13.5" class="sans">IPA audio talaffuz va Anki (.csv) eksport bilan shaxsiy lug'at.</text>
+      <rect x="28" y="128" width="70" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="63.0" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">Python</text><rect x="108" y="128" width="92" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="154.2" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">Win32 API</text><rect x="210.39999999999998" y="128" width="70" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="245.4" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">SQLite</text><rect x="290.4" y="128" width="100" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="340.4" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">Inno Setup</text>
+    </g>
+    <g transform="translate(0, 202)">
+      <rect width="586" height="178" rx="18" fill="#111a2e" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="24" width="4" height="44" rx="2" fill="#6366f1"/>
+
+      <text x="28" y="34" fill="#6366f1" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">03  ·  HACKATHON · FULL-STACK</text>
+      <text x="28" y="64" fill="#f8fafc" font-size="24" font-weight="800" letter-spacing="-0.4" class="sans">BAIS Platform</text>
+      <text x="28" y="90" fill="#94a3b8" font-size="13.5" class="sans">Savdo va logistika ekotizimi: xaridor, ishlab chiqaruvchi</text>
+      <text x="28" y="110" fill="#94a3b8" font-size="13.5" class="sans">va haydovchi uchun alohida rolga asoslangan kabinetlar.</text>
+      <rect x="28" y="128" width="70" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="63.0" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">React</text><rect x="108" y="128" width="77" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="146.6" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">FastAPI</text><rect x="195.2" y="128" width="100" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="245.2" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">PostgreSQL</text><rect x="305.2" y="128" width="70" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="340.2" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">Docker</text>
+    </g>
+    <g transform="translate(614, 202)">
+      <rect width="586" height="178" rx="18" fill="#111a2e" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="24" width="4" height="44" rx="2" fill="#f59e0b"/>
+
+      <text x="28" y="34" fill="#f59e0b" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">04  ·  AI · WEB · MEDIA</text>
+      <text x="28" y="64" fill="#f8fafc" font-size="24" font-weight="800" letter-spacing="-0.4" class="sans">Wallpaper Studio</text>
+      <text x="28" y="90" fill="#94a3b8" font-size="13.5" class="sans">Brauzer ichida ishlovchi zamonaviy wallpaper studiya —</text>
+      <text x="28" y="110" fill="#94a3b8" font-size="13.5" class="sans">ONNX Runtime Web AI ishlovi va Mediabunny media dvigateli.</text>
+      <rect x="28" y="128" width="85" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="70.4" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">React 19</text><rect x="122.8" y="128" width="100" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="172.8" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">TypeScript</text><rect x="232.8" y="128" width="85" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="275.2" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">ONNX Web</text><rect x="327.6" y="128" width="108" height="26" rx="7" fill="#0d1526" stroke="#1e293b"/><text x="381.4" y="145" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">Tailwind v4</text>
+    </g>
+</svg>

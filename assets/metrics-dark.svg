@@ -1,0 +1,36 @@
+<svg width="1200" height="126" viewBox="0 0 1200 126" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  
+    <g transform="translate(0, 0)">
+      <rect width="282" height="126" rx="16" fill="#111a2e" stroke="#1e293b" stroke-width="1"/>
+      <rect x="20" y="0" width="64" height="3" rx="1.5" fill="#22d3ee"/>
+      <text x="24" y="54" fill="#f8fafc" font-size="38" font-weight="800" letter-spacing="-1" class="sans">14</text>
+      <text x="24" y="80" fill="#22d3ee" font-size="13.5" font-weight="700" class="sans">Public Repositories</text>
+      <text x="24" y="102" fill="#64748b" font-size="12" class="sans">Active open-source &amp; demo repos</text>
+    </g>
+    <g transform="translate(306, 0)">
+      <rect width="282" height="126" rx="16" fill="#111a2e" stroke="#1e293b" stroke-width="1"/>
+      <rect x="20" y="0" width="64" height="3" rx="1.5" fill="#6366f1"/>
+      <text x="24" y="54" fill="#f8fafc" font-size="38" font-weight="800" letter-spacing="-1" class="sans">94</text>
+      <text x="24" y="80" fill="#6366f1" font-size="13.5" font-weight="700" class="sans">Contributions (1Y)</text>
+      <text x="24" y="102" fill="#64748b" font-size="12" class="sans">82 commits · 12 new repos</text>
+    </g>
+    <g transform="translate(612, 0)">
+      <rect width="282" height="126" rx="16" fill="#111a2e" stroke="#1e293b" stroke-width="1"/>
+      <rect x="20" y="0" width="64" height="3" rx="1.5" fill="#10b981"/>
+      <text x="24" y="54" fill="#f8fafc" font-size="38" font-weight="800" letter-spacing="-1" class="sans">2</text>
+      <text x="24" y="80" fill="#10b981" font-size="13.5" font-weight="700" class="sans">Live Vercel Apps</text>
+      <text x="24" y="102" fill="#64748b" font-size="12" class="sans">GALEON &amp; Hisobchi AI online</text>
+    </g>
+    <g transform="translate(918, 0)">
+      <rect width="282" height="126" rx="16" fill="#111a2e" stroke="#1e293b" stroke-width="1"/>
+      <rect x="20" y="0" width="64" height="3" rx="1.5" fill="#f59e0b"/>
+      <text x="24" y="54" fill="#f8fafc" font-size="38" font-weight="800" letter-spacing="-1" class="sans">4+</text>
+      <text x="24" y="80" fill="#f59e0b" font-size="13.5" font-weight="700" class="sans">Engineering Domains</text>
+      <text x="24" y="102" fill="#64748b" font-size="12" class="sans">Web · API · AI · Windows Desktop</text>
+    </g>
+</svg>

@@ -1,0 +1,124 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0891b2"/>
+      <stop offset="50%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0891b2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="84%" cy="76%" r="45%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#e2e8f0" stroke-width="1" stroke-opacity="0.65"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="20"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, ui-monospace, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.85); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes scan {
+        0% { transform: translateX(-220px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(520px); opacity: 0; }
+      }
+      @keyframes floatSoft {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      .dot-live { transform-box: fill-box; transform-origin: center; animation: pulseDot 2s ease-in-out infinite; }
+      .cursor { animation: blink 1.05s steps(1) infinite; }
+      .scanline { animation: scan 3.6s ease-in-out infinite; }
+      .term-float { animation: floatSoft 5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow1)"/>
+    <rect width="1200" height="320" fill="url(#glow2)"/>
+
+    <!-- Top glowing accent bar -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accentGrad)"/>
+
+    <!-- Left column -->
+    <g transform="translate(56, 48)">
+      <!-- Status pill -->
+      <rect x="0" y="0" width="318" height="30" rx="15" fill="#e0f2fe" stroke="#0891b2" stroke-opacity="0.45" stroke-width="1"/>
+      <circle class="dot-live" cx="18" cy="15" r="4.5" fill="#059669"/>
+      <text x="32" y="19.5" fill="#0369a1" font-size="11.5" font-weight="600" letter-spacing="0.8" class="mono">OPEN TO COLLAB · UZBEKISTAN</text>
+
+      <!-- Name -->
+      <text x="0" y="96" fill="#0f172a" font-size="52" font-weight="800" letter-spacing="-1.2" class="sans">Quvonchbek Qosimov</text>
+
+      <!-- Animated underline bar -->
+      <rect x="0" y="112" width="490" height="3" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+      <rect class="scanline" x="0" y="112" width="140" height="3" rx="1.5" fill="url(#accentGrad)"/>
+
+      <!-- Role & tagline -->
+      <text x="0" y="148" fill="#475569" font-size="20" font-weight="500" class="sans">Full-Stack, AI &amp; Systems Developer</text>
+      <text x="0" y="176" fill="#64748b" font-size="14.5" class="sans">Building fast, practical products — from Windows desktop tools to full-stack web platforms.</text>
+
+      <!-- Tech chips -->
+      <g transform="translate(0, 200)">
+        <rect x="0" y="0" width="76" height="28" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="38" y="18.5" text-anchor="middle" fill="#0891b2" font-size="12" font-weight="600" class="mono">Python</text>
+
+        <rect x="86" y="0" width="96" height="28" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="134" y="18.5" text-anchor="middle" fill="#4f46e5" font-size="12" font-weight="600" class="mono">TypeScript</text>
+
+        <rect x="192" y="0" width="72" height="28" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="228" y="18.5" text-anchor="middle" fill="#0891b2" font-size="12" font-weight="600" class="mono">React</text>
+
+        <rect x="274" y="0" width="78" height="28" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="313" y="18.5" text-anchor="middle" fill="#059669" font-size="12" font-weight="600" class="mono">FastAPI</text>
+
+        <rect x="362" y="0" width="102" height="28" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="413" y="18.5" text-anchor="middle" fill="#d97706" font-size="12" font-weight="600" class="mono">PostgreSQL</text>
+      </g>
+    </g>
+
+    <!-- Right floating terminal card -->
+    <g class="term-float" transform="translate(756, 46)">
+      <rect x="0" y="0" width="388" height="228" rx="14" fill="#0f172a" stroke="#0284c7" stroke-opacity="0.35" stroke-width="1.2"/>
+      <rect x="0" y="0" width="388" height="34" rx="14" fill="#1e293b"/>
+      <rect x="0" y="20" width="388" height="14" fill="#1e293b"/>
+      <circle cx="18" cy="17" r="5" fill="#ef4444"/>
+      <circle cx="36" cy="17" r="5" fill="#f59e0b"/>
+      <circle cx="54" cy="17" r="5" fill="#22c55e"/>
+      <text x="194" y="21" text-anchor="middle" fill="#94a3b8" font-size="11.5" class="mono">quvonchbek@github — profile.json</text>
+
+      <g transform="translate(22, 62)" font-size="13.2" class="mono">
+        <text y="0" fill="#94a3b8">{</text>
+        <text y="24" x="16"><tspan fill="#7dd3fc">"role"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#86efac">"Full-Stack Developer"</tspan><tspan fill="#94a3b8">,</tspan></text>
+        <text y="48" x="16"><tspan fill="#7dd3fc">"focus"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#86efac">"AI"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#86efac">"Web"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#86efac">"Desktop"</tspan><tspan fill="#94a3b8">],</tspan></text>
+        <text y="72" x="16"><tspan fill="#7dd3fc">"repos"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fcd34d">14</tspan><tspan fill="#94a3b8">,</tspan></text>
+        <text y="96" x="16"><tspan fill="#7dd3fc">"commits_1y"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fcd34d">82</tspan><tspan fill="#94a3b8">,</tspan></text>
+        <text y="120" x="16"><tspan fill="#7dd3fc">"status"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#86efac">"shipping daily"</tspan></text>
+        <text y="144" fill="#94a3b8">}</text>
+        <rect class="cursor" x="18" y="132" width="8" height="14" rx="1" fill="#0891b2"/>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="20" stroke="#cbd5e1" stroke-width="1"/>
+</svg>
