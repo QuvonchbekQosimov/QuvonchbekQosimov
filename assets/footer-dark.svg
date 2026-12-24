@@ -1,17 +1,17 @@
-<svg width="1200" height="96" viewBox="0 0 1200 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="104" viewBox="0 0 1200 104" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="fGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="50%" stop-color="#6366f1"/>
-      <stop offset="100%" stop-color="#10b981"/>
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
     </linearGradient>
-    <linearGradient id="fBg" x1="0" y1="0" x2="1200" y2="96" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0b1120"/>
-      <stop offset="100%" stop-color="#0f172a"/>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1200" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060b16"/>
+      <stop offset="100%" stop-color="#0a1224"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="1199" height="95" rx="16" fill="url(#fBg)" stroke="#1e293b"/>
-  <rect x="0" y="92" width="1200" height="4" rx="2" fill="url(#fGrad)"/>
-  <text x="600" y="42" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16" font-weight="700">Building practical, fast &amp; human-friendly software from Uzbekistan</text>
-  <text x="600" y="68" text-anchor="middle" fill="#64748b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12.5">Star a repo if it helped you  ·  Always open to interesting ideas &amp; collaborations</text>
+  <rect x="0.5" y="0.5" width="1199" height="103" rx="16" fill="url(#fBg)" stroke="#162642"/>
+  <rect x="0" y="100" width="1200" height="4" rx="2" fill="url(#fGrad)"/>
+  <text x="600" y="42" text-anchor="middle" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16.5" font-weight="800">[ QQ ]  ·  Building the future, securing the present.</text>
+  <text x="600" y="70" text-anchor="middle" fill="#64748b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12">Have a project in mind, need a security audit, or want to collaborate?  ·  Inbox open · 24h response</text>
 </svg>
